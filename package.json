@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-desktop",
+  "version": "1.0.0",
+  "description": "A futuristic desktop AI assistant inspired by JARVIS",
+  "main": "frontend/electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "backend": "python -m uvicorn backend.main:app --host 127.0.0.1 --port 8001"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
